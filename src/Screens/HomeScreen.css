@@ -1,0 +1,135 @@
+.head {
+    display: flex;
+    margin: 15px;
+    padding-bottom: 5px;
+    border-bottom: 2px solid gray;
+    justify-content: space-evenly;
+}
+
+.head-left {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.head-middle {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.head-right {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.brand-name {
+    font-size: 35px;
+    color: black;
+    margin: 0px;
+    margin-left: 15px;
+}
+
+.logo {
+    height: 60px;
+    width: 60px;
+}
+
+.search {
+    float: left;
+    display: block;
+    border-radius: 10px;
+    width: 200px;
+    height: 25px;
+    outline: 0px;
+    border: 2px solid lightgray;
+}
+
+.search:hover {
+    border: 2px solid grey;
+}
+
+.search-logo{
+    width: 30px;
+}
+
+.btn {
+    border: 0px;
+    outline: 0px;
+    background-color: white;
+    margin: 0px;
+}
+
+.favorite-logo {
+    width: 30px;
+}
+
+.account-logo {
+    width: 40px;
+}
+
+.background {
+    
+    margin: 0px;
+}
+
+.brand-description {
+    font-size: larger;
+    text-align: center;
+    color: black;
+    margin: 10px;
+}
+
+        
+.slider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 20px;
+}
+
+.image {
+    object-fit: cover; 
+}
+
+.top-categories {
+
+    margin: 30px 0px 20px 0px;
+    text-align: center;
+    font-size: xx-large;
+}
+
+.card {
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid lightgray;
+    border-radius: 8px;
+    padding: 16px;
+    margin: 10px;
+    width: 300px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.card:hover{
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.product-title {
+    margin: 0px;
+    display: flex;
+    justify-content: center;
+}
+
+.categories {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.product-price {
+    margin: 10px 0px 0px 0px;
+    display: flex;
+    justify-content: center;
+    font-size: x-large;
+}

@@ -1,0 +1,87 @@
+.product-tag-name {
+    margin: 20px;
+
+}
+
+.card {
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid lightgray;
+    border-radius: 8px;
+    padding: 16px;
+    margin: 10px;
+    width: 300px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.card:hover{
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.product-image {
+    border-radius: 50%;
+    width: 250px;
+}
+
+.product-title {
+    margin: 0px;
+    display: flex;
+    justify-content: center;
+}
+
+.product-price {
+    margin: 0px;
+    display: flex;
+    justify-content: center;
+    font-size: x-large;
+}
+
+.item-count {
+    display: flex;
+    border: 2px solid lightgray;
+    border-radius: 50px;
+    width: fit-content;
+    padding: 5px;
+    height: 20px;
+}
+
+.item-count:hover {
+    border: 2px solid gray;
+}
+
+.price-items {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 5px;
+}
+
+.count-item {
+    margin: 0px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: lightgray;
+    outline: 0px;
+    /* border: 2px solid black; */
+    border: 0px;
+    cursor: pointer;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+
+.count-item:hover {
+    background-color: rgb(255, 255, 255);
+    font-size: larger;
+}
+
+.count {
+    margin: 0px 10px 0px 10px;
+}
